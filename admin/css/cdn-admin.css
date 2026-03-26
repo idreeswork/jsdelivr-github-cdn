@@ -1,0 +1,142 @@
+/* jsDelivr CDN Plugin — Admin Styles */
+
+/* ─── App wrapper ─────────────────────────────────── */
+.jcdn-app { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.jcdn-disabled { opacity: 0.5; pointer-events: none; }
+
+/* ─── Drop zone ───────────────────────────────────── */
+.jcdn-dropzone {
+  border: 2px dashed #bbb;
+  border-radius: 10px;
+  background: #fafafa;
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color .2s, background .2s;
+  margin-bottom: 20px;
+  position: relative;
+}
+.jcdn-dropzone:hover,
+.jcdn-dropzone.jcdn-drag-over {
+  border-color: #2271b1;
+  background: #eef3fa;
+}
+.jcdn-dropzone-icon { font-size: 48px; line-height: 1; margin-bottom: 12px; }
+.jcdn-dropzone-text { font-size: 16px; color: #333; margin-bottom: 6px; }
+.jcdn-dropzone-sub  { font-size: 12px; color: #888; }
+.jcdn-browse-link   { color: #2271b1; cursor: pointer; text-decoration: underline; }
+
+/* ─── Queue ───────────────────────────────────────── */
+.jcdn-queue { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden; margin-bottom: 20px; }
+.jcdn-queue-header {
+  display: flex; align-items: center; gap: 8px;
+  padding: 12px 16px; background: #f6f7f7; border-bottom: 1px solid #e0e0e0;
+}
+.jcdn-queue-header h3 { margin: 0; flex: 1; font-size: 14px; }
+
+.jcdn-queue-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; border-bottom: 1px solid #f0f0f0;
+}
+.jcdn-queue-item:last-child { border-bottom: none; }
+.jcdn-queue-thumb {
+  width: 48px; height: 48px; border-radius: 6px; object-fit: cover;
+  flex-shrink: 0; background: #e0e0e0;
+}
+.jcdn-queue-name  { flex: 1; font-size: 13px; color: #333; word-break: break-all; }
+.jcdn-queue-size  { font-size: 11px; color: #888; }
+.jcdn-queue-status { font-size: 12px; min-width: 80px; text-align: right; }
+.jcdn-queue-remove { background: none; border: none; cursor: pointer; color: #d63638; font-size: 16px; padding: 0 4px; }
+
+/* upload states */
+.jcdn-status-pending  { color: #888; }
+.jcdn-status-uploading{ color: #2271b1; }
+.jcdn-status-done     { color: #2ea44f; font-weight: 600; }
+.jcdn-status-error    { color: #d63638; }
+
+/* mini progress bar on each item */
+.jcdn-item-progress {
+  height: 3px; background: #e0e0e0; border-radius: 2px; margin-top: 4px; overflow: hidden;
+}
+.jcdn-item-progress-fill {
+  height: 100%; background: #2271b1; border-radius: 2px; width: 0; transition: width .3s;
+}
+
+/* ─── Results ─────────────────────────────────────── */
+.jcdn-results { background: #fff; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden; margin-bottom: 20px; }
+.jcdn-results-header {
+  display: flex; align-items: center; gap: 8px;
+  padding: 12px 16px; background: #f0fff4; border-bottom: 1px solid #c3e6cb;
+}
+.jcdn-results-header h3 { margin: 0; flex: 1; font-size: 14px; color: #2ea44f; }
+
+.jcdn-result-item {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 12px 16px; border-bottom: 1px solid #f0f0f0;
+}
+.jcdn-result-item:last-child { border-bottom: none; }
+.jcdn-result-thumb {
+  width: 56px; height: 56px; border-radius: 6px; object-fit: cover; flex-shrink: 0;
+}
+.jcdn-result-info { flex: 1; min-width: 0; }
+.jcdn-result-name { font-size: 12px; color: #888; margin-bottom: 4px; }
+.jcdn-result-url-row { display: flex; align-items: center; gap: 6px; }
+.jcdn-result-url {
+  font-size: 12px; font-family: monospace; color: #2271b1;
+  word-break: break-all; flex: 1; text-decoration: none;
+}
+.jcdn-result-url:hover { text-decoration: underline; }
+.jcdn-copy-btn {
+  background: #f6f7f7; border: 1px solid #ddd; border-radius: 4px;
+  padding: 3px 8px; font-size: 11px; cursor: pointer; flex-shrink: 0;
+  transition: background .1s;
+}
+.jcdn-copy-btn:hover  { background: #e0e0e0; }
+.jcdn-copy-btn.copied { background: #2ea44f; color: #fff; border-color: #2ea44f; }
+
+/* ─── Info box ────────────────────────────────────── */
+.jcdn-info-box {
+  background: #f6f7f7; border: 1px solid #e0e0e0; border-radius: 8px;
+  padding: 16px 20px; margin-top: 20px; font-size: 13px;
+}
+.jcdn-info-box h3 { margin: 0 0 10px; font-size: 14px; }
+.jcdn-info-box ol { margin: 0 0 10px 20px; line-height: 1.8; }
+
+/* ─── Stats (migrate page) ────────────────────────── */
+.jcdn-stats-row { display: flex; gap: 16px; margin-bottom: 20px; }
+.jcdn-stat-card {
+  flex: 1; background: #fff; border: 1px solid #e0e0e0; border-radius: 8px;
+  padding: 16px; text-align: center;
+}
+.jcdn-stat-card.jcdn-stat-success { border-color: #2ea44f; background: #f0fff4; }
+.jcdn-stat-card.jcdn-stat-pending { border-color: #f0a500; background: #fffbf0; }
+.jcdn-stat-num   { font-size: 28px; font-weight: 700; color: #333; }
+.jcdn-stat-label { font-size: 12px; color: #888; margin-top: 4px; }
+
+/* ─── Progress bar ────────────────────────────────── */
+.jcdn-progress-wrap {
+  background: #e0e0e0; border-radius: 6px; height: 12px; overflow: hidden; margin-bottom: 4px;
+}
+.jcdn-progress-bar { height: 100%; background: #2ea44f; transition: width .4s ease; border-radius: 6px; }
+
+/* ─── Migrate controls ────────────────────────────── */
+.jcdn-migrate-controls { display: flex; gap: 12px; margin-bottom: 20px; align-items: center; }
+
+/* ─── Log ─────────────────────────────────────────── */
+.jcdn-log {
+  background: #1e1e1e; color: #d4d4d4; border-radius: 8px; overflow: hidden; margin-bottom: 20px;
+}
+.jcdn-log-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 16px; background: #2d2d2d; border-bottom: 1px solid #444;
+}
+.jcdn-log-header strong { color: #fff; font-size: 13px; }
+#jcdn-log-entries {
+  max-height: 300px; overflow-y: auto; padding: 8px 0;
+  font-family: monospace; font-size: 12px; line-height: 1.6;
+}
+.jcdn-log-entry { padding: 2px 16px; }
+.jcdn-log-entry.ok     { color: #4ec9b0; }
+.jcdn-log-entry.error  { color: #f48771; }
+.jcdn-log-entry.skip   { color: #888; }
+.jcdn-log-entry.info   { color: #9cdcfe; }
